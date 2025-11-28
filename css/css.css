@@ -1,0 +1,224 @@
+ body{
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to right, #364a40 65%, transparent 30%),
+            url("../images/lush\ green.jpg") center/cover no-repeat;
+            color: white;
+        }
+        .nav {
+    font-size: 12px;
+    padding: 10px 20px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Montserrat', sans-serif;
+    position: relative;
+}
+        .nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.nav a {
+    text-decoration: none;
+    color: white;
+}
+
+
+/* Hide hamburger on desktop */
+.menu-toggle {
+    display: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+        .button {
+            background-color: white;
+            color: #000;
+            padding: 8px 16px;
+            border-radius: 80px;
+            transition: background 0.5s ease;
+        }
+        .button {
+         white-space: nowrap;     /* prevents the text from breaking into 2 lines */
+    display: inline-flex;    /* makes it center internally */
+    align-items: center;
+    justify-content: center;
+}
+
+        .button:hover{
+            background-color: green;
+            color: white;
+        }
+        .the{
+            font-size: 75px;
+          font-family: 'Montserrat', sans-serif;
+        }
+        .letters {
+            margin-bottom: 30px;
+            margin-top: 10px;
+        }
+        .letters .the:nth-child(1){
+            margin-left: 450px;
+        }
+        .letters .the:nth-child(2){
+            margin-left: 300px;
+        }
+        .letters .the:nth-child(3){
+            margin-left: 550px;
+        }
+        .bottom {
+            position: fixed;
+            bottom: 0;
+            display: flex;
+            font-size: 10px;
+            filter: brightness(70%);
+            gap: 10px;
+            width: 450px;
+        }
+
+
+  /* ============================= */
+/* 📱 MEDIUM PHONES – up to 768px */
+/* ============================= */
+@media (max-width: 768px) {
+
+  /* NAV */
+  .nav {
+    padding: 10px 16px;
+    font-size: 13px;
+    gap: 12px;
+  }
+
+  /* Hide nav links until clicked */
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: rgba(0,0,0,0.85);
+    padding: 18px 22px;
+    border-radius: 10px;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+    backdrop-filter: blur(4px);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  /* Show hamburger */
+  .menu-toggle {
+    display: block;
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+  }
+
+  .logo {
+    font-size: 15px;
+    font-weight: bold;
+  }
+
+  /* Button adjustments */
+  .button {
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+
+  /* Heading sizes */
+  .the {
+    font-size: 40px;
+  }
+
+  .letters {
+    margin-bottom: 25px;
+    margin-top: 15px;
+  }
+
+ .letters .the:nth-child(1){ margin-left: 40%; }
+    .letters .the:nth-child(2){ margin-left: 20%; }
+    .letters .the:nth-child(3){ margin-left: 60%; }
+
+  /* Bottom text */
+  .bottom {
+    font-size: 7px;
+    width: 100%;
+    gap: 10px;
+  }
+}
+
+     @media (max-width: 480px) {
+
+    .nav {
+        padding: 8px 12px;
+        font-size: 10px;
+        gap: 10px;
+    }
+
+    /* HIDE THE NAV LINKS UNTIL CLICKED */
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 55px;
+        right: 15px;
+        background: rgba(0,0,0,0.85);
+        padding: 15px 20px;
+        border-radius: 10px;
+        flex-direction: column;
+        gap: 12px;
+        z-index: 999;
+        backdrop-filter: blur(4px);
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+        color: white;
+        font-size: 24px;
+        padding: 5px;
+    }
+
+    .logo {
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    /* Remove the cause of uneven layout */
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    .button {
+        padding: 5px 10px;
+        font-size: 9px;
+        white-space: nowrap;
+    }
+
+    .the {
+        font-size: 27px;
+    }
+
+    .letters {
+        margin-bottom: 20px;
+        margin-top: 12px;
+    }
+
+    .letters .the:nth-child(1){ margin-left: 40%; }
+    .letters .the:nth-child(2){ margin-left: 20%; }
+    .letters .the:nth-child(3){ margin-left: 60%; }
+
+    .bottom {
+        font-size: 5px;
+        width: 100%;
+        overflow: hidden;
+        height: 18%;
+    }
+}
